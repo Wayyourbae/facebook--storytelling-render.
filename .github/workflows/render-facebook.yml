@@ -1,0 +1,42 @@
+name: Render Facebook storytelling
+on:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: "Story yang dirender"
+        required: true
+        default: "all"
+        type: choice
+        options:
+          - all
+          - story06
+          - story07
+          - story08
+          - story09
+          - story10
+jobs:
+  render:
+    name: Render ${{ matrix.story }}
+    if: ${{ inputs.story == 'all' || inputs.story == matrix.story }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        story: [story06, story07, story08, story09, story10]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: >-
+          npx remotion render src/index.ts "FbStorySkill-${{ matrix.story }}"
+          "out/FbStorySkill-${{ matrix.story }}.mp4"
+          --codec=h264 --crf=23 --concurrency=2 --overwrite
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FbStorySkill-${{ matrix.story }}
+          path: out/FbStorySkill-${{ matrix.story }}.mp4
+          if-no-files-found: error
+          retention-days: 7
