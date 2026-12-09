@@ -1,0 +1,3518 @@
+{
+ "story06": {
+  "id": "story06",
+  "num": 6,
+  "slug": "night-bus",
+  "title": "The Night Bus Driver Who Kept an Extra Seat",
+  "audio": "fb-storytelling/story-06-night-bus.mp3",
+  "backdrop": "city",
+  "hero": "#FFC440",
+  "accent": "#2EC4B6",
+  "bg": "#0A1836",
+  "bg2": "#123B5C",
+  "ground": "#1C2E4A",
+  "ink": "#F4F7FF",
+  "main": {
+   "name": "Marcus",
+   "skin": "#7A4A2B",
+   "hair": "#D9D9D9",
+   "hairStyle": "cap",
+   "clothes": "#0E7C86",
+   "pants": "#1B2A4A",
+   "accessory": "glasses",
+   "beard": true
+  },
+  "second": {
+   "name": "Mrs. Odell",
+   "skin": "#C68863",
+   "hair": "#E8E8E8",
+   "hairStyle": "bun",
+   "clothes": "#7A2233",
+   "pants": "#3A2A3A",
+   "accessory": "scarf",
+   "beard": false
+  },
+  "duration": 465.44,
+  "captions": [
+   [
+    0.0,
+    4.76,
+    "The passenger who climbed aboard at two in the morning with empty pockets and snow on"
+   ],
+   [
+    4.76,
+    10.3,
+    "her shoulders would end up changing my route and the way I understood my whole job."
+   ],
+   [
+    10.3,
+    15.82,
+    "My name is Marcus Bell. I am fifty-eight, and for twenty-six years I have driven the"
+   ],
+   [
+    15.82,
+    19.32,
+    "night bus through Detroit while most of the city sleeps."
+   ],
+   [
+    19.32,
+    24.18,
+    "At night, every passenger carries a reason they cannot wait until morning."
+   ],
+   [
+    24.18,
+    29.84,
+    "My route winds past warehouses, apartment towers, a closed bakery, and the old hospital"
+   ],
+   [
+    29.84,
+    35.74,
+    "on the east side. In winter, the heater rattles and snow turns every streetlamp into a"
+   ],
+   [
+    35.74,
+    40.74,
+    "small yellow moon. I know which corners ice first, which nurse gets off near the"
+   ],
+   [
+    40.74,
+    44.02,
+    "laundry, and which cook sleeps through his stop."
+   ],
+   [
+    44.02,
+    48.24,
+    "That Friday, snow had fallen since supper and the roads were slick."
+   ],
+   [
+    48.24,
+    51.72,
+    "At two in the morning, I pulled up outside the shuttered hospital."
+   ],
+   [
+    51.72,
+    53.8,
+    "The building had been closed for years."
+   ],
+   [
+    53.8,
+    58.74,
+    "Its windows were dark, the emergency sign was gone, and all that remained by the curb"
+   ],
+   [
+    58.74,
+    62.18,
+    "was a green bench under a crooked route sign."
+   ],
+   [
+    62.18,
+    65.42,
+    "Nobody was supposed to get on there. Nobody ever did."
+   ],
+   [
+    65.42,
+    69.0,
+    "Then the doors folded open and she stepped up out of the snow."
+   ],
+   [
+    69.0,
+    74.1,
+    "She was small and straight-backed, with a silver bun, a burgundy coat buttoned to her"
+   ],
+   [
+    74.1,
+    78.78,
+    "chin, and a yellow scarf bright enough to see from half a block away."
+   ],
+   [
+    78.78,
+    82.72,
+    "She searched her purse, frowned, and searched again."
+   ],
+   [
+    82.72,
+    87.28,
+    "Her gloves shook a little. I told her not to worry about the fare and to take the warm"
+   ],
+   [
+    87.28,
+    93.16,
+    "seat behind me. She thanked me with her whole face and said her name was Mrs. Odell."
+   ],
+   [
+    93.16,
+    97.8,
+    "When I asked where she was headed, she looked toward the dark hospital and said, just"
+   ],
+   [
+    97.8,
+    103.72,
+    "here, if you do not mind. Then she rode the rest of the loop in silence, watching snowy"
+   ],
+   [
+    103.72,
+    107.04,
+    "streets pass like pages. The next Friday, she was there again."
+   ],
+   [
+    107.04,
+    112.28,
+    "And the Friday after that. Always near two in the morning, always the burgundy coat and"
+   ],
+   [
+    112.28,
+    115.06,
+    "yellow scarf. Sometimes she had exact change."
+   ],
+   [
+    115.06,
+    120.74,
+    "Sometimes she did not. I began keeping a few coins by the fare box, though I never told"
+   ],
+   [
+    120.74,
+    124.46,
+    "her they were mine. A driver learns not to embarrass people."
+   ],
+   [
+    124.46,
+    128.28,
+    "You make the moment easy, as if kindness were part of the route."
+   ],
+   [
+    128.28,
+    131.58,
+    "For a while, I told myself it was none of my business."
+   ],
+   [
+    131.58,
+    136.06,
+    "Night passengers value their privacy. You do not ask questions through the rearview"
+   ],
+   [
+    136.06,
+    140.36,
+    "mirror. But Mrs. Odell never seemed to be going anywhere."
+   ],
+   [
+    140.36,
+    144.52,
+    "She rode the full loop, then asked to be let off at the same bench."
+   ],
+   [
+    144.52,
+    148.66,
+    "One night, snow fell so hard I could barely see the route sign."
+   ],
+   [
+    148.66,
+    153.82,
+    "She stood beside the bench holding a paper cup, letting steam rise into her face."
+   ],
+   [
+    153.82,
+    158.58,
+    "When she boarded, she offered me a second cup kept warm in a cloth bag."
+   ],
+   [
+    158.58,
+    161.78,
+    "It was cocoa, sweet and a little too hot."
+   ],
+   [
+    161.78,
+    165.4,
+    "I said drivers were not supposed to accept gifts on duty."
+   ],
+   [
+    165.4,
+    169.08,
+    "She said, then consider it rent for the extra seat."
+   ],
+   [
+    169.08,
+    174.52,
+    "That broke the silence. Her husband, Walter Odell, had driven this same route for"
+   ],
+   [
+    174.52,
+    179.98,
+    "thirty-one years. When the hospital was open, he took his break on that green bench, and"
+   ],
+   [
+    179.98,
+    184.1,
+    "she met him there after her shift in the laundry across the street."
+   ],
+   [
+    184.1,
+    190.12,
+    "The night he proposed, he had no ring, so he tied a paper transfer around her finger and"
+   ],
+   [
+    190.12,
+    193.52,
+    "promised to do better by spring. He did do better."
+   ],
+   [
+    193.52,
+    198.58,
+    "They had forty-three years, two children, and a small house with a stubborn porch."
+   ],
+   [
+    198.58,
+    202.5,
+    "Walter died four winters ago, just after the hospital closed."
+   ],
+   [
+    202.5,
+    207.02,
+    "Mrs. Odell said the bench was the last place that still remembered them young."
+   ],
+   [
+    207.02,
+    212.32,
+    "She did not ride to get somewhere. She rode because, for one quiet loop, the streets"
+   ],
+   [
+    212.32,
+    215.34,
+    "sounded the way they used to when Walter came home."
+   ],
+   [
+    215.34,
+    218.82,
+    "After that, I left the seat behind me empty on Fridays."
+   ],
+   [
+    218.82,
+    223.7,
+    "I just stopped putting my lunch bag there, and other passengers somehow understood."
+   ],
+   [
+    223.7,
+    227.2,
+    "The nurse moved her bag. The cook woke and shifted over."
+   ],
+   [
+    227.2,
+    232.22,
+    "Even the teenager with wet shoes stood until Mrs. Odell was settled, pretending he"
+   ],
+   [
+    232.22,
+    237.6,
+    "preferred the rail. Then, in early February, a notice appeared in the break room."
+   ],
+   [
+    237.6,
+    242.04,
+    "The city was reviewing overnight service, and our route was on the list."
+   ],
+   [
+    242.04,
+    245.84,
+    "Low ridership, the paper said. High cost per passenger."
+   ],
+   [
+    245.84,
+    250.6,
+    "A public meeting would be held in two weeks, and after that the night bus might be cut"
+   ],
+   [
+    250.6,
+    256.76,
+    "to weekends, or ended altogether. All I could see was a green bench in the snow and a"
+   ],
+   [
+    256.76,
+    259.98,
+    "yellow scarf waiting for a bus that would never come."
+   ],
+   [
+    259.98,
+    265.74,
+    "I did not tell Mrs. Odell right away. That Friday she brought cocoa again and asked why"
+   ],
+   [
+    265.74,
+    269.04,
+    "I was quieter than the engine. So I told her."
+   ],
+   [
+    269.04,
+    274.5,
+    "She listened, hands wrapped around her cup, then nodded toward the hospital and said,"
+   ],
+   [
+    274.5,
+    278.4,
+    "Walter always said a route is not lines on a map."
+   ],
+   [
+    278.4,
+    281.34,
+    "It is the people who trust it to show up."
+   ],
+   [
+    281.34,
+    286.22,
+    "Word travels strangely on a night bus. I mentioned the meeting to the nurse, who told"
+   ],
+   [
+    286.22,
+    291.24,
+    "two orderlies. The cook told the dishwasher who rode home after midnight."
+   ],
+   [
+    291.24,
+    295.78,
+    "The teenager told his grandmother, who told her church group, who apparently told half"
+   ],
+   [
+    295.78,
+    300.68,
+    "the east side. People simply asked when the meeting started and whether riders could"
+   ],
+   [
+    300.68,
+    305.24,
+    "speak. On meeting night, I expected a handful of tired faces."
+   ],
+   [
+    305.24,
+    309.34,
+    "Instead, the community room filled until people stood along the wall."
+   ],
+   [
+    309.34,
+    311.44,
+    "The nurse came straight from her shift."
+   ],
+   [
+    311.44,
+    316.22,
+    "The cook brought rolls from the diner. A warehouse worker said the bus reached the only"
+   ],
+   [
+    316.22,
+    318.76,
+    "job that let him take his daughter to school."
+   ],
+   [
+    318.76,
+    323.4,
+    "A young mother said it let her visit her father without choosing between a taxi and"
+   ],
+   [
+    323.4,
+    329.24,
+    "groceries. Mrs. Odell arrived last, burgundy coat neat, yellow scarf folded at her"
+   ],
+   [
+    329.24,
+    334.76,
+    "throat. She spoke first about hospital cleaners, laundry workers, security guards, and"
+   ],
+   [
+    334.76,
+    338.16,
+    "people whose work begins when office lights go out."
+   ],
+   [
+    338.16,
+    343.42,
+    "Then she said, some of us ride because we have to, and some because this bus is where"
+   ],
+   [
+    343.42,
+    348.94,
+    "our lives happened. Either way, we are still here, and we are still counting on it."
+   ],
+   [
+    348.94,
+    353.74,
+    "The decision did not come that night. But the room had made its point, and the review"
+   ],
+   [
+    353.74,
+    357.6,
+    "was delayed. A month later, the break-room notice changed."
+   ],
+   [
+    357.6,
+    361.9,
+    "The night bus would keep running, with a smaller schedule on the quietest nights, but"
+   ],
+   [
+    361.9,
+    366.78,
+    "Fridays would stay. I read that line twice and laughed out loud."
+   ],
+   [
+    366.78,
+    371.14,
+    "That Friday, the snow had stopped and the streets shone under the lamps."
+   ],
+   [
+    371.14,
+    376.88,
+    "Mrs. Odell boarded with exact change, dropped it into the fare box one coin at a time,"
+   ],
+   [
+    376.88,
+    380.1,
+    "and took her seat behind me. The nurse was there."
+   ],
+   [
+    380.1,
+    385.34,
+    "The cook was there. Even the teenager was there, in dry boots someone had quietly left"
+   ],
+   [
+    385.34,
+    390.54,
+    "for him at the diner. We rode the loop together, past the river, the warehouses, the"
+   ],
+   [
+    390.54,
+    395.78,
+    "dark hospital, and the green bench. Near the end, Mrs. Odell leaned forward and said,"
+   ],
+   [
+    395.78,
+    400.96,
+    "Walter would have liked you, Marcus. I said I hoped he would not mind me keeping his"
+   ],
+   [
+    400.96,
+    406.04,
+    "seat warm. She smiled at my reflection and said, that seat was never his."
+   ],
+   [
+    406.04,
+    410.12,
+    "It belonged to whoever needed the night to be a little less lonely."
+   ],
+   [
+    410.12,
+    414.96,
+    "Then she stepped down at the bench, lifted one gloved hand, and walked home through the"
+   ],
+   [
+    414.96,
+    417.96,
+    "blue edge of dawn. I still drive that route."
+   ],
+   [
+    417.96,
+    423.62,
+    "The hospital is still dark, the bench still collects snow, and on Fridays I still clear"
+   ],
+   [
+    423.62,
+    427.98,
+    "the seat behind me before her stop. Some nights Mrs. Odell rides."
+   ],
+   [
+    427.98,
+    432.58,
+    "Some nights she only waves, as if to say the city is keeping its promise."
+   ],
+   [
+    432.58,
+    438.42,
+    "I wave back, check my mirrors, and pull away slowly, because arriving matters, but so"
+   ],
+   [
+    438.42,
+    442.5,
+    "does being expected. Maybe that is what a route really is."
+   ],
+   [
+    442.5,
+    446.44,
+    "Not the sign, not the schedule, and not the coins in the fare box."
+   ],
+   [
+    446.44,
+    451.3,
+    "It is a promise repeated often enough that strangers begin to look out for one another"
+   ],
+   [
+    451.3,
+    456.72,
+    "in the dark. So let me ask you this, quietly, the way the city asks at two in the"
+   ],
+   [
+    456.72,
+    462.4,
+    "morning: who is still waiting for you to show up, and what small promise could you keep"
+   ],
+   [
+    462.4,
+    465.44,
+    "this week so they know they have not been forgotten?"
+   ]
+  ],
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 24.18,
+    "object": "bus",
+    "para": 0
+   },
+   {
+    "start": 24.18,
+    "end": 44.02,
+    "object": "bus",
+    "para": 1
+   },
+   {
+    "start": 44.02,
+    "end": 65.42,
+    "object": "bench",
+    "para": 2
+   },
+   {
+    "start": 65.42,
+    "end": 84.22,
+    "object": "snow",
+    "para": 3
+   },
+   {
+    "start": 84.22,
+    "end": 105.46,
+    "object": "seat",
+    "para": 4
+   },
+   {
+    "start": 105.46,
+    "end": 128.28,
+    "object": "bus",
+    "para": 5
+   },
+   {
+    "start": 128.28,
+    "end": 144.52,
+    "object": "bus",
+    "para": 6
+   },
+   {
+    "start": 144.52,
+    "end": 169.08,
+    "object": "bus",
+    "para": 7
+   },
+   {
+    "start": 169.08,
+    "end": 192.54,
+    "object": "bench",
+    "para": 8
+   },
+   {
+    "start": 192.54,
+    "end": 215.34,
+    "object": "bench",
+    "para": 9
+   },
+   {
+    "start": 215.34,
+    "end": 233.58,
+    "object": "bus",
+    "para": 10
+   },
+   {
+    "start": 233.58,
+    "end": 259.98,
+    "object": "bus",
+    "para": 11
+   },
+   {
+    "start": 259.98,
+    "end": 281.34,
+    "object": "bus",
+    "para": 12
+   },
+   {
+    "start": 281.34,
+    "end": 301.4,
+    "object": "people",
+    "para": 13
+   },
+   {
+    "start": 301.4,
+    "end": 324.48,
+    "object": "people",
+    "para": 14
+   },
+   {
+    "start": 324.48,
+    "end": 348.94,
+    "object": "bus",
+    "para": 15
+   },
+   {
+    "start": 348.94,
+    "end": 366.78,
+    "object": "snow",
+    "para": 16
+   },
+   {
+    "start": 366.78,
+    "end": 393.1,
+    "object": "coin",
+    "para": 17
+   },
+   {
+    "start": 393.1,
+    "end": 416.48,
+    "object": "seat",
+    "para": 18
+   },
+   {
+    "start": 416.48,
+    "end": 439.9,
+    "object": "bus",
+    "para": 19
+   },
+   {
+    "start": 439.9,
+    "end": 465.44,
+    "object": "coin",
+    "para": 20
+   }
+  ]
+ },
+ "story07": {
+  "id": "story07",
+  "num": 7,
+  "slug": "recipe-card",
+  "title": "The Recipe Card My Mother Never Finished",
+  "audio": "fb-storytelling/story-07-recipe-card.mp3",
+  "backdrop": "bakery",
+  "hero": "#E4572E",
+  "accent": "#2A9D8F",
+  "bg": "#F7E8D5",
+  "bg2": "#EFC9A8",
+  "ground": "#B56545",
+  "ink": "#3B2416",
+  "main": {
+   "name": "Elena",
+   "skin": "#C68863",
+   "hair": "#2B1A12",
+   "hairStyle": "curly",
+   "clothes": "#FFF3E0",
+   "pants": "#8A4B2F",
+   "accessory": "apron",
+   "beard": false
+  },
+  "second": {
+   "name": "Mother",
+   "skin": "#B87A52",
+   "hair": "#6B4A35",
+   "hairStyle": "braid",
+   "clothes": "#C96F8A",
+   "pants": "#5C3A4A",
+   "accessory": "apron",
+   "beard": false
+  },
+  "duration": 473.04,
+  "captions": [
+   [
+    0.0,
+    4.04,
+    "My mother left the last line of her biscochito recipe blank,"
+   ],
+   [
+    4.04,
+    8.46,
+    "and for years I believed she had simply run out of room on the card."
+   ],
+   [
+    8.46,
+    10.12,
+    "I am Elena Ruiz."
+   ],
+   [
+    10.12,
+    15.42,
+    "I am forty four years old, and I run the little bakery my mother opened on a side street"
+   ],
+   [
+    15.42,
+    21.36,
+    "in Santa Fe, New Mexico. The walls are adobe, the door is painted turquoise,"
+   ],
+   [
+    21.36,
+    25.8,
+    "and every morning the desert light comes through the front windows before the first"
+   ],
+   [
+    25.8,
+    31.28,
+    "customers do. Inheriting a bakery means inheriting ovens, shelves,"
+   ],
+   [
+    31.28,
+    34.72,
+    "and questions you never asked while there was still time."
+   ],
+   [
+    34.72,
+    37.72,
+    "When my mother retired, she handed me the keys,"
+   ],
+   [
+    37.72,
+    41.18,
+    "a ring of measuring spoons worn smooth at the edges,"
+   ],
+   [
+    41.18,
+    45.08,
+    "and a wooden box of recipe cards tied with kitchen string."
+   ],
+   [
+    45.08,
+    48.2,
+    "Most of the cards were stained in familiar ways."
+   ],
+   [
+    48.2,
+    50.48,
+    "Vanilla darkened one corner."
+   ],
+   [
+    50.48,
+    54.55,
+    "A thumbprint of cinnamon sat beside the instructions for empanadas."
+   ],
+   [
+    54.55,
+    59.42,
+    "On the card for biscochitos, our anise cookies dusted with cinnamon sugar,"
+   ],
+   [
+    59.42,
+    64.64,
+    "every ingredient was written in her careful blue ink, except the last one."
+   ],
+   [
+    64.64,
+    70.84,
+    "There was only a blank line, and beneath it, in smaller writing, the words, you will know."
+   ],
+   [
+    70.84,
+    75.1,
+    "At first, I laughed. My mother had always enjoyed a small mystery,"
+   ],
+   [
+    75.1,
+    78.68,
+    "especially when she could watch someone else try to solve it."
+   ],
+   [
+    78.68,
+    82.2,
+    "I told myself the missing ingredient was probably something ordinary,"
+   ],
+   [
+    82.2,
+    85.96,
+    "like a pinch of salt or an extra spoonful of sugar."
+   ],
+   [
+    85.96,
+    90.52,
+    "But the cookies sold under her name had a reputation in our neighborhood."
+   ],
+   [
+    90.52,
+    93.76,
+    "People ordered them for weddings, funerals, baptisms,"
+   ],
+   [
+    93.76,
+    99.02,
+    "and quiet afternoons when nothing special was happening except that someone needed a"
+   ],
+   [
+    99.02,
+    101.0,
+    "reason to sit down together."
+   ],
+   [
+    101.0,
+    105.28,
+    "I did not want the first tray under my name to taste like an apology."
+   ],
+   [
+    105.28,
+    107.6,
+    "So I began experimenting before dawn,"
+   ],
+   [
+    107.6,
+    111.58,
+    "when the bakery was still dark and the oven made the only sound."
+   ],
+   [
+    111.58,
+    116.52,
+    "I added orange zest, and the cookies tasted bright but restless."
+   ],
+   [
+    116.52,
+    119.5,
+    "I tried almond extract, and they became too sweet,"
+   ],
+   [
+    119.5,
+    122.4,
+    "as if they were trying to impress somebody."
+   ],
+   [
+    122.4,
+    125.12,
+    "I ground the anise finer, then coarser."
+   ],
+   [
+    125.12,
+    127.9,
+    "I used brown butter, then ordinary butter,"
+   ],
+   [
+    127.9,
+    131.26,
+    "then lard the way my grandmother had insisted on."
+   ],
+   [
+    131.26,
+    135.48,
+    "Each batch was good enough to sell, but none of them was hers."
+   ],
+   [
+    135.48,
+    139.92,
+    "Something in the middle of the flavor kept stepping aside before I could name it."
+   ],
+   [
+    139.92,
+    145.26,
+    "My staff could tell how each test had gone by whether the tray reached the register or"
+   ],
+   [
+    145.26,
+    150.26,
+    "went home with them. For three weeks, nobody bought biscochitos from our house."
+   ],
+   [
+    150.26,
+    153.58,
+    "I told myself I was protecting my mother's reputation."
+   ],
+   [
+    153.58,
+    155.98,
+    "The truth was simpler and harder."
+   ],
+   [
+    155.98,
+    161.1,
+    "As long as I did not sell them, I did not have to admit that she had taken one small piece"
+   ],
+   [
+    161.1,
+    162.94,
+    "of the bakery with her when she left."
+   ],
+   [
+    162.94,
+    166.38,
+    "Then one rainy Thursday, Mr. Delgado came in for coffee."
+   ],
+   [
+    166.38,
+    170.8,
+    "He was eighty six, walked with a cane carved like a coyote,"
+   ],
+   [
+    170.8,
+    175.12,
+    "and had been buying my mother's biscochitos since before I was born."
+   ],
+   [
+    175.12,
+    179.6,
+    "He looked at the empty place in the display case and asked whether I was saving the good"
+   ],
+   [
+    179.6,
+    181.6,
+    "cookies for somebody important."
+   ],
+   [
+    181.6,
+    185.7,
+    "I showed him the card, expecting him to solve it in one sentence."
+   ],
+   [
+    185.7,
+    189.48,
+    "Instead, he smiled into his cup and said, Elena,"
+   ],
+   [
+    189.48,
+    192.68,
+    "your mother never made those cookies the same way twice."
+   ],
+   [
+    192.68,
+    197.36,
+    "He told me she changed the final ingredient depending on who the cookies were for."
+   ],
+   [
+    197.36,
+    200.82,
+    "For a neighbor who had lost her husband, she added a little honey,"
+   ],
+   [
+    200.82,
+    204.18,
+    "because grief made everything taste flat."
+   ],
+   [
+    204.18,
+    209.56,
+    "For a bride who was nervous about marrying into a large family, she used lemon zest,"
+   ],
+   [
+    209.56,
+    211.76,
+    "something fresh at the edge."
+   ],
+   [
+    211.76,
+    217.7,
+    "For students far from home, she added extra cinnamon, because warmth was the point."
+   ],
+   [
+    217.7,
+    220.54,
+    "The recipe was not incomplete, he said."
+   ],
+   [
+    220.54,
+    224.06,
+    "It was waiting for me to look at the person standing in front of me."
+   ],
+   [
+    224.06,
+    227.16,
+    "A recipe is supposed to protect you from guessing."
+   ],
+   [
+    227.16,
+    230.98,
+    "My mother had given me the flour, the chilling time, and the oven heat."
+   ],
+   [
+    230.98,
+    236.74,
+    "What she had not given me was permission to stop treating her card like a locked door."
+   ],
+   [
+    236.74,
+    241.92,
+    "That night, I sat at the bakery counter after closing and read the blank line again."
+   ],
+   [
+    241.92,
+    245.54,
+    "You will know. It no longer sounded like a riddle."
+   ],
+   [
+    245.54,
+    247.14,
+    "It sounded like trust."
+   ],
+   [
+    247.14,
+    249.18,
+    "The first person I baked them for was Mrs."
+   ],
+   [
+    249.18,
+    254.14,
+    "Ortiz, who lived two doors down and had recently buried her sister."
+   ],
+   [
+    254.14,
+    259.34,
+    "She had been coming into the bakery every afternoon, ordering tea she barely drank,"
+   ],
+   [
+    259.34,
+    262.2,
+    "just to sit where other people were talking."
+   ],
+   [
+    262.2,
+    265.3,
+    "I made the dough slowly, the way my mother taught me,"
+   ],
+   [
+    265.3,
+    268.94,
+    "creaming the fat and sugar until it looked like wet sand."
+   ],
+   [
+    268.94,
+    274.14,
+    "At the end, I added honey, not much, only enough to soften the anise."
+   ],
+   [
+    274.14,
+    279.16,
+    "When Mrs. Ortiz took a bite, she did not say they tasted like my mother's."
+   ],
+   [
+    279.16,
+    283.64,
+    "She said they tasted like somebody had thought about her before she arrived."
+   ],
+   [
+    283.64,
+    287.56,
+    "A month later, a young couple asked for biscochitos for their wedding."
+   ],
+   [
+    287.56,
+    289.86,
+    "The bride kept apologizing for being nervous,"
+   ],
+   [
+    289.86,
+    294.76,
+    "and the groom kept holding her hand as if that might keep the whole day from moving too"
+   ],
+   [
+    294.76,
+    300.38,
+    "fast. I added lemon zest to their batch and cut the cookies into small stars."
+   ],
+   [
+    300.38,
+    304.9,
+    "At the reception, the bride's grandmother found me near the coffee urn and said the"
+   ],
+   [
+    304.9,
+    306.64,
+    "cookies tasted hopeful."
+   ],
+   [
+    306.64,
+    312.06,
+    "Choosing it made me pay attention, and attention has a flavor people can recognize."
+   ],
+   [
+    312.06,
+    317.0,
+    "In the fall, a student from the college began stopping by after her evening class."
+   ],
+   [
+    317.0,
+    322.82,
+    "She was nineteen, far from her family in another state, and she always bought one cookie,"
+   ],
+   [
+    322.82,
+    327.48,
+    "never a bag, because she said a bag made her feel as if she were stocking up against"
+   ],
+   [
+    327.48,
+    333.44,
+    "loneliness. For her, I added extra cinnamon and warmed the cookie before wrapping it."
+   ],
+   [
+    333.44,
+    337.72,
+    "She stood by the window eating it while the light went pink over the street."
+   ],
+   [
+    337.72,
+    340.38,
+    "Then she called her mother, right there between the tables,"
+   ],
+   [
+    340.38,
+    343.48,
+    "and laughed for the first time since I had met her."
+   ],
+   [
+    343.48,
+    346.38,
+    "After that, the blank line stopped frightening me."
+   ],
+   [
+    346.38,
+    351.76,
+    "I began keeping notes on the backs of order slips, not as rules, but as reminders."
+   ],
+   [
+    351.76,
+    354.88,
+    "Honey for sorrow. Lemon for beginnings."
+   ],
+   [
+    354.88,
+    356.8,
+    "Cinnamon for distance."
+   ],
+   [
+    356.8,
+    361.9,
+    "A little chile, only a whisper, for the retired teacher who said retirement had made her"
+   ],
+   [
+    361.9,
+    363.62,
+    "days too polite."
+   ],
+   [
+    363.62,
+    369.24,
+    "Toasted pecans for my brother, who needed something sturdy the week he became a father."
+   ],
+   [
+    369.24,
+    372.4,
+    "None of these choices belonged on every card."
+   ],
+   [
+    372.4,
+    377.36,
+    "That was the point. The last ingredient was not a secret to recover."
+   ],
+   [
+    377.36,
+    379.24,
+    "It was a decision to make."
+   ],
+   [
+    379.24,
+    382.48,
+    "I still think about my mother in the bakery, especially early,"
+   ],
+   [
+    382.48,
+    387.94,
+    "when the first tray goes in and the whole room smells of anise and warm sugar."
+   ],
+   [
+    387.94,
+    391.0,
+    "I picture her gray streaked braid over one shoulder,"
+   ],
+   [
+    391.0,
+    394.88,
+    "her floral dress under a flour dusted apron,"
+   ],
+   [
+    394.88,
+    400.46,
+    "tasting a crumb and nodding to herself before she ever offered one to anyone else."
+   ],
+   [
+    400.46,
+    403.02,
+    "She was not careless with that recipe."
+   ],
+   [
+    403.02,
+    408.4,
+    "She was teaching me that care cannot be measured only in cups and teaspoons."
+   ],
+   [
+    408.4,
+    412.0,
+    "Sometimes care is the part you have to notice for yourself."
+   ],
+   [
+    412.0,
+    415.26,
+    "Last spring, I finally took a fresh card from the box."
+   ],
+   [
+    415.26,
+    420.24,
+    "I copied every ingredient in my own handwriting, including the blank line at the bottom."
+   ],
+   [
+    420.24,
+    424.5,
+    "Underneath it, I wrote, choose for the person, not for the recipe."
+   ],
+   [
+    424.5,
+    428.36,
+    "Then I placed my card beside hers, not on top of it."
+   ],
+   [
+    428.36,
+    433.26,
+    "The bakery still has her name in the window, and now it has mine beneath it, smaller,"
+   ],
+   [
+    433.26,
+    437.12,
+    "the way a daughter's name ought to be when she is still learning."
+   ],
+   [
+    437.12,
+    440.98,
+    "Customers still ask what makes the biscochitos taste the way they do."
+   ],
+   [
+    440.98,
+    443.08,
+    "I tell them it depends on the day."
+   ],
+   [
+    443.08,
+    446.36,
+    "Maybe that is what we inherit from the people we love."
+   ],
+   [
+    446.36,
+    451.98,
+    "Not a perfect set of instructions, but a place where the instructions end and our own"
+   ],
+   [
+    451.98,
+    459.42,
+    "attention has to begin. My mother left me flour, anise, cinnamon, and a blank line."
+   ],
+   [
+    459.42,
+    463.46,
+    "It took me years to understand that the blank was not empty."
+   ],
+   [
+    463.46,
+    467.16,
+    "It was the part of the recipe she trusted me to finish."
+   ],
+   [
+    467.16,
+    470.6,
+    "What is one thing someone you loved left unfinished,"
+   ],
+   [
+    470.6,
+    473.04,
+    "trusting you to complete it in your own way?"
+   ]
+  ],
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 33.2,
+    "object": "card",
+    "para": 0
+   },
+   {
+    "start": 33.2,
+    "end": 66.05,
+    "object": "card",
+    "para": 2
+   },
+   {
+    "start": 66.05,
+    "end": 99.59,
+    "object": "cookie",
+    "para": 3
+   },
+   {
+    "start": 99.59,
+    "end": 133.47,
+    "object": "cookie",
+    "para": 4
+   },
+   {
+    "start": 133.47,
+    "end": 159.06,
+    "object": "oven",
+    "para": 5
+   },
+   {
+    "start": 159.06,
+    "end": 189.49,
+    "object": "cookie",
+    "para": 6
+   },
+   {
+    "start": 189.49,
+    "end": 220.96,
+    "object": "cookie",
+    "para": 7
+   },
+   {
+    "start": 220.96,
+    "end": 245.16,
+    "object": "card",
+    "para": 8
+   },
+   {
+    "start": 245.16,
+    "end": 282.16,
+    "object": "oven",
+    "para": 9
+   },
+   {
+    "start": 282.16,
+    "end": 311.21,
+    "object": "cookie",
+    "para": 10
+   },
+   {
+    "start": 311.21,
+    "end": 345.44,
+    "object": "cookie",
+    "para": 11
+   },
+   {
+    "start": 345.44,
+    "end": 377.95,
+    "object": "card",
+    "para": 12
+   },
+   {
+    "start": 377.95,
+    "end": 409.41,
+    "object": "oven",
+    "para": 13
+   },
+   {
+    "start": 409.41,
+    "end": 443.99,
+    "object": "card",
+    "para": 14
+   },
+   {
+    "start": 443.99,
+    "end": 473.04,
+    "object": "card",
+    "para": 15
+   }
+  ]
+ },
+ "story08": {
+  "id": "story08",
+  "num": 8,
+  "slug": "grocery-receipt",
+  "title": "The Grocery Receipt I Kept in My Wallet",
+  "audio": "fb-storytelling/story-08-grocery-receipt.mp3",
+  "backdrop": "market",
+  "hero": "#F57C20",
+  "accent": "#228B54",
+  "bg": "#FFF6E0",
+  "bg2": "#DDF0D8",
+  "ground": "#C9A876",
+  "ink": "#23351F",
+  "main": {
+   "name": "Caleb",
+   "skin": "#E8B48C",
+   "hair": "#4A2E1B",
+   "hairStyle": "short",
+   "clothes": "#2E7D4F",
+   "pants": "#33526B",
+   "accessory": "glasses",
+   "beard": false
+  },
+  "second": {
+   "name": "Mia",
+   "skin": "#E8B48C",
+   "hair": "#3A2415",
+   "hairStyle": "ponytail",
+   "clothes": "#F57C20",
+   "pants": "#E4572E",
+   "accessory": "none",
+   "beard": false,
+   "small": true
+  },
+  "duration": 498.92,
+  "captions": [
+   [
+    0.0,
+    5.98,
+    "One grocery receipt taught me more about money than any paycheck ever had, and I still"
+   ],
+   [
+    5.98,
+    9.2,
+    "carry it in my wallet. My name is Caleb Turner."
+   ],
+   [
+    9.2,
+    15.05,
+    "I am thirty-six years old, and I live in Austin, Texas, with my wife, Dana, and our"
+   ],
+   [
+    15.05,
+    20.28,
+    "eight-year-old daughter, Mia. A year ago, I thought being a good provider meant never"
+   ],
+   [
+    20.28,
+    25.68,
+    "looking at a price tag. If Mia wanted strawberries in January, I bought them without"
+   ],
+   [
+    25.68,
+    29.5,
+    "checking the cost. I told myself that was love."
+   ],
+   [
+    29.5,
+    34.96,
+    "Really, much of it was pride. The receipt came from a Saturday when Dana's parents were"
+   ],
+   [
+    34.96,
+    40.5,
+    "coming for dinner. Her father had just retired, her mother was bringing pie, and I"
+   ],
+   [
+    40.5,
+    44.3,
+    "wanted our table to look like we had everything figured out."
+   ],
+   [
+    44.3,
+    49.82,
+    "I walked into the supermarket with no list, a hungry stomach, and a plan to impress"
+   ],
+   [
+    49.82,
+    55.94,
+    "people who already loved us, and that pride followed me down every bright aisle in the"
+   ],
+   [
+    55.94,
+    60.92,
+    "store. I started with good intentions. Chicken, rice, and green beans would have been"
+   ],
+   [
+    60.92,
+    65.82,
+    "plenty. Then I saw ribeyes on a red tray and thought, why not."
+   ],
+   [
+    65.82,
+    71.38,
+    "Then came imported cheese, olive oil with a label I could not pronounce, sparkling water"
+   ],
+   [
+    71.38,
+    77.46,
+    "in glass bottles, fresh herbs in plastic boxes, and a bakery cake, even though Dana's"
+   ],
+   [
+    77.46,
+    83.08,
+    "mother was bringing pie. Mia rode in the cart, swinging her legs and naming everything"
+   ],
+   [
+    83.08,
+    88.84,
+    "we passed. When she asked why we needed three kinds of crackers, I laughed and said,"
+   ],
+   [
+    88.84,
+    95.0,
+    "\"For options.\" Children sometimes ask the simple thing adults are working hard not to"
+   ],
+   [
+    95.0,
+    98.66,
+    "hear. At checkout, the cashier was kind and fast."
+   ],
+   [
+    98.66,
+    104.06,
+    "The scanner beeped and beeped. Limes, two kinds of salsa, flowers grabbed near the door"
+   ],
+   [
+    104.06,
+    106.98,
+    "because the table suddenly seemed bare."
+   ],
+   [
+    106.98,
+    112.14,
+    "Then the screen settled on two hundred twelve dollars and forty-seven cents."
+   ],
+   [
+    112.14,
+    117.94,
+    "I smiled like that number was normal. Inside, my stomach dropped through the floor."
+   ],
+   [
+    117.94,
+    122.08,
+    "I paid and folded the receipt into my wallet without looking at it."
+   ],
+   [
+    122.08,
+    127.28,
+    "On the drive home, Mia asked if we were rich now because we had cake and pie."
+   ],
+   [
+    127.28,
+    133.38,
+    "I said, \"Not exactly.\" At home, Dana unpacked the bags while I stood at the counter."
+   ],
+   [
+    133.38,
+    139.04,
+    "She did not scold me. She lined up the duplicates, looked at three open jars of jam"
+   ],
+   [
+    139.04,
+    144.66,
+    "already in the fridge, and asked, \"Caleb, what were we trying to prove?\" That question"
+   ],
+   [
+    144.66,
+    148.48,
+    "stayed with me through dinner. Her parents were wonderful."
+   ],
+   [
+    148.48,
+    152.76,
+    "The meal was warm because people were together, not because I had bought the most"
+   ],
+   [
+    152.76,
+    158.4,
+    "expensive version of everything. That night, I smoothed the receipt flat on the kitchen"
+   ],
+   [
+    158.4,
+    162.19,
+    "table. I read every line. Forty-one dollars of meat."
+   ],
+   [
+    162.19,
+    165.18,
+    "Eighteen dollars of drinks we barely touched."
+   ],
+   [
+    165.18,
+    169.3,
+    "Herbs that would wilt by Tuesday. Crackers for options."
+   ],
+   [
+    169.3,
+    174.92,
+    "The total was two hundred twelve dollars and forty-seven cents, almost a quarter of our"
+   ],
+   [
+    174.92,
+    178.34,
+    "grocery money for the month. I had not bought dinner."
+   ],
+   [
+    178.34,
+    182.68,
+    "I had bought a feeling, and the feeling had already expired."
+   ],
+   [
+    182.68,
+    188.16,
+    "The next morning was Sunday. Mia found me staring at the receipt, coffee going cold"
+   ],
+   [
+    188.16,
+    191.54,
+    "beside it. She asked if it was a treasure map."
+   ],
+   [
+    191.54,
+    197.42,
+    "I said it was more like a report card. She drew a star by the cake, and I laughed."
+   ],
+   [
+    197.42,
+    202.76,
+    "We made a deal at that table. Every Sunday, before anyone went to a store, we would"
+   ],
+   [
+    202.76,
+    205.5,
+    "write a list together and put it on the fridge."
+   ],
+   [
+    205.5,
+    209.7,
+    "Mia could choose one fun item each week if it fit the list."
+   ],
+   [
+    209.7,
+    213.26,
+    "I had to check the pantry before buying anything we already owned."
+   ],
+   [
+    213.26,
+    220.06,
+    "Dana added the rule I needed most: no shopping hungry, and no shopping to impress"
+   ],
+   [
+    220.06,
+    223.84,
+    "anybody. Our first list looked almost too simple."
+   ],
+   [
+    223.84,
+    230.54,
+    "Eggs, tortillas, beans, rice, carrots, apples, chicken thighs, and Mia's fun item,"
+   ],
+   [
+    230.54,
+    235.02,
+    "popcorn kernels. At the store, I kept reaching for old habits."
+   ],
+   [
+    235.02,
+    240.55,
+    "Mia tapped the paper and asked, \"Is it on the list, Dad?\" Then we started comparing."
+   ],
+   [
+    240.55,
+    246.26,
+    "Store-brand beans cost less than name-brand beans, and in a pot with garlic and cumin,"
+   ],
+   [
+    246.26,
+    251.5,
+    "nobody could tell the difference. Frozen peas were cheaper than fresh and did not spoil"
+   ],
+   [
+    251.5,
+    257.66,
+    "by Thursday. A big bag of rice cost more that day but saved us for weeks."
+   ],
+   [
+    257.66,
+    260.74,
+    "Mia loved finding the lower price per ounce."
+   ],
+   [
+    260.74,
+    265.16,
+    "She called herself the label detective, and she was better at it than I was."
+   ],
+   [
+    265.16,
+    271.06,
+    "A few weeks later, our church opened a community pantry shelf in the fellowship hall."
+   ],
+   [
+    271.06,
+    275.58,
+    "Anyone could take what they needed, and anyone could leave what they had extra."
+   ],
+   [
+    275.58,
+    279.98,
+    "We brought the unopened crackers and sparkling water from that big trip."
+   ],
+   [
+    279.98,
+    284.24,
+    "Mia carried the crackers in like she was delivering treasure to a neighbor."
+   ],
+   [
+    284.24,
+    287.08,
+    "The pantry changed how I saw our kitchen."
+   ],
+   [
+    287.08,
+    290.76,
+    "Some weeks we left canned tomatoes or extra tortillas."
+   ],
+   [
+    290.76,
+    295.84,
+    "One tight week, when my truck needed a battery, we took lentils and peanut butter"
+   ],
+   [
+    295.84,
+    302.08,
+    "without making a speech about it. Giving and receiving help can live in the same family."
+   ],
+   [
+    302.08,
+    308.24,
+    "Sunday cooking became the best part. We made one big pot together, usually soup, chili,"
+   ],
+   [
+    308.24,
+    311.58,
+    "or beans and rice with vegetables that needed using up."
+   ],
+   [
+    311.58,
+    315.74,
+    "Mia washed carrots and tore herbs with serious concentration."
+   ],
+   [
+    315.74,
+    320.16,
+    "I chopped onions and tried not to cry in front of the label detective."
+   ],
+   [
+    320.16,
+    324.14,
+    "Steam fogged the kitchen window while we worked side by side."
+   ],
+   [
+    324.14,
+    326.94,
+    "That pot carried us through busy weekdays."
+   ],
+   [
+    326.94,
+    331.34,
+    "When friends stopped by, there was almost always enough to share, which taught me"
+   ],
+   [
+    331.34,
+    337.12,
+    "something my expensive cart never had. Generosity is not buying too much."
+   ],
+   [
+    337.12,
+    342.94,
+    "Generosity is knowing what you have, using it well, and still making room at the table."
+   ],
+   [
+    342.94,
+    347.84,
+    "We started a savings jar on the counter, an old pickle jar with a green lid."
+   ],
+   [
+    347.84,
+    353.84,
+    "Whenever groceries came in under our one hundred forty dollar weekly target, we put part"
+   ],
+   [
+    353.84,
+    358.68,
+    "of the difference in the jar. Five dollars here, twelve dollars there."
+   ],
+   [
+    358.68,
+    363.32,
+    "Mia drew a bicycle on a sticky note and pressed it to the glass."
+   ],
+   [
+    363.32,
+    367.98,
+    "Her old bike was too small, and she had waited patiently for months."
+   ],
+   [
+    367.98,
+    373.2,
+    "Not every week went well. I bought expensive coffee once because the bag looked serious"
+   ],
+   [
+    373.2,
+    378.18,
+    "and adult. Mia raised one eyebrow and asked if it was on the list."
+   ],
+   [
+    378.18,
+    383.64,
+    "It was not. A year after that Saturday, we entered the same supermarket with a list and"
+   ],
+   [
+    383.64,
+    387.8,
+    "Mia walking beside the cart, too tall now to ride in it."
+   ],
+   [
+    387.8,
+    393.96,
+    "We bought chicken, rice, green beans, eggs, tortillas, carrots, apples, store-brand"
+   ],
+   [
+    393.96,
+    399.36,
+    "beans, frozen peas, and one small cake Mia chose as her fun item."
+   ],
+   [
+    399.36,
+    403.44,
+    "The cart was full. It just was not full of proof."
+   ],
+   [
+    403.44,
+    408.54,
+    "At checkout, the total was one hundred eighteen dollars and thirty-six cents."
+   ],
+   [
+    408.54,
+    414.98,
+    "Mia whispered, \"Label detective wins again.\" I laughed so hard the cashier smiled."
+   ],
+   [
+    414.98,
+    420.74,
+    "That cart cost ninety-four dollars less than the one a year before, and I did not feel"
+   ],
+   [
+    420.74,
+    426.38,
+    "deprived for one second. I felt clear, like the list had given us back a choice."
+   ],
+   [
+    426.38,
+    433.04,
+    "The savings jar, plus money not wasted on wilted herbs and duplicate jam, paid for Mia's"
+   ],
+   [
+    433.04,
+    438.6,
+    "new bicycle. It was teal, with a bell she rang before we left the parking lot."
+   ],
+   [
+    438.6,
+    444.18,
+    "She rode up and down our street that evening, orange overalls bright in the late sun,"
+   ],
+   [
+    444.18,
+    447.08,
+    "calling out each time she passed the mailbox."
+   ],
+   [
+    447.08,
+    451.78,
+    "I still keep the old receipt in my wallet, folded behind my driver's license."
+   ],
+   [
+    451.78,
+    457.3,
+    "The ink has faded, but the total is still there: two hundred twelve dollars and"
+   ],
+   [
+    457.3,
+    460.88,
+    "forty-seven cents. I do not keep it to punish myself."
+   ],
+   [
+    460.88,
+    466.76,
+    "It reminds me that love does not need imported cheese, and a family table does not need"
+   ],
+   [
+    466.76,
+    472.36,
+    "an audience to be full. Mia still checks the fridge list every Sunday and chooses one"
+   ],
+   [
+    472.36,
+    478.34,
+    "fun item. Someday she will shop for her own home, and I hope she remembers the label"
+   ],
+   [
+    478.34,
+    483.86,
+    "detective, the big soup pot, the pantry shelf, and the bicycle bell."
+   ],
+   [
+    483.86,
+    489.2,
+    "More than that, I hope she remembers that enough can be a joyful word."
+   ],
+   [
+    489.2,
+    495.36,
+    "So I wonder, what small piece of paper, or one honest question from someone you love,"
+   ],
+   [
+    495.36,
+    498.92,
+    "has quietly changed the way your family lives?"
+   ]
+  ],
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 31.68,
+    "object": "receipt",
+    "para": 0
+   },
+   {
+    "start": 31.68,
+    "end": 56.56,
+    "object": "cart",
+    "para": 2
+   },
+   {
+    "start": 56.56,
+    "end": 78.8,
+    "object": "list",
+    "para": 3
+   },
+   {
+    "start": 78.8,
+    "end": 95.56,
+    "object": "cart",
+    "para": 4
+   },
+   {
+    "start": 95.56,
+    "end": 117.94,
+    "object": "receipt",
+    "para": 5
+   },
+   {
+    "start": 117.94,
+    "end": 144.14,
+    "object": "receipt",
+    "para": 6
+   },
+   {
+    "start": 144.14,
+    "end": 159.1,
+    "object": "soup",
+    "para": 7
+   },
+   {
+    "start": 159.1,
+    "end": 182.68,
+    "object": "receipt",
+    "para": 8
+   },
+   {
+    "start": 182.68,
+    "end": 197.42,
+    "object": "receipt",
+    "para": 9
+   },
+   {
+    "start": 197.42,
+    "end": 221.2,
+    "object": "list",
+    "para": 10
+   },
+   {
+    "start": 221.2,
+    "end": 238.26,
+    "object": "list",
+    "para": 11
+   },
+   {
+    "start": 238.26,
+    "end": 265.16,
+    "object": "list",
+    "para": 12
+   },
+   {
+    "start": 265.16,
+    "end": 284.24,
+    "object": "shelf",
+    "para": 13
+   },
+   {
+    "start": 284.24,
+    "end": 302.08,
+    "object": "soup",
+    "para": 14
+   },
+   {
+    "start": 302.08,
+    "end": 324.14,
+    "object": "soup",
+    "para": 15
+   },
+   {
+    "start": 324.14,
+    "end": 342.94,
+    "object": "soup",
+    "para": 16
+   },
+   {
+    "start": 342.94,
+    "end": 367.98,
+    "object": "receipt",
+    "para": 17
+   },
+   {
+    "start": 367.98,
+    "end": 403.44,
+    "object": "cart",
+    "para": 18
+   },
+   {
+    "start": 403.44,
+    "end": 426.38,
+    "object": "receipt",
+    "para": 20
+   },
+   {
+    "start": 426.38,
+    "end": 447.08,
+    "object": "bike",
+    "para": 21
+   },
+   {
+    "start": 447.08,
+    "end": 468.42,
+    "object": "receipt",
+    "para": 22
+   },
+   {
+    "start": 468.42,
+    "end": 489.2,
+    "object": "list",
+    "para": 23
+   },
+   {
+    "start": 489.2,
+    "end": 498.92,
+    "object": "heart",
+    "para": 24
+   }
+  ]
+ },
+ "story09": {
+  "id": "story09",
+  "num": 9,
+  "slug": "lighthouse",
+  "title": "The Lighthouse Keeper's Last Winter",
+  "audio": "fb-storytelling/story-09-lighthouse.mp3",
+  "backdrop": "coast",
+  "hero": "#E63946",
+  "accent": "#F4A261",
+  "bg": "#10243E",
+  "bg2": "#1D4258",
+  "ground": "#334155",
+  "ink": "#F1F5F9",
+  "main": {
+   "name": "Ruth",
+   "skin": "#E8B48C",
+   "hair": "#D9D9D9",
+   "hairStyle": "bun",
+   "clothes": "#C1272D",
+   "pants": "#243447",
+   "accessory": "souwester",
+   "beard": false
+  },
+  "second": {
+   "name": "Daniel",
+   "skin": "#C68863",
+   "hair": "#222222",
+   "hairStyle": "short",
+   "clothes": "#F57C20",
+   "pants": "#243447",
+   "accessory": "vest",
+   "beard": false
+  },
+  "duration": 534.83,
+  "captions": [
+   [
+    0.0,
+    6.76,
+    "On the last night of my final winter at the light, the lamp blinked three times, paused,"
+   ],
+   [
+    6.76,
+    13.24,
+    "and blinked three times again, and I stood there with my hand on the rail wondering who had"
+   ],
+   [
+    13.24,
+    16.14,
+    "taught it a pattern I never set."
+   ],
+   [
+    16.14,
+    20.72,
+    "My name is Ruth Callahan, and I am seventy-one years old."
+   ],
+   [
+    20.72,
+    26.6,
+    "For thirty-eight winters I kept the lighthouse on Gull Rock, off the coast of Maine,"
+   ],
+   [
+    26.6,
+    30.26,
+    "where the water turns the color of slate."
+   ],
+   [
+    30.26,
+    35.7,
+    "This winter was to be my last. In the spring, the light would be automated,"
+   ],
+   [
+    35.7,
+    40.8,
+    "watched by sensors and a screen in an office two towns away."
+   ],
+   [
+    40.8,
+    47.6,
+    "A polite letter thanked me for my service and used the word transition four times,"
+   ],
+   [
+    47.6,
+    51.28,
+    "as if a whole life could be folded into an envelope."
+   ],
+   [
+    51.28,
+    53.59,
+    "I did not argue with the letter."
+   ],
+   [
+    53.59,
+    58.84,
+    "My knees had begun arguing with the stairs, and they were winning."
+   ],
+   [
+    58.84,
+    64.68,
+    "But every evening at dusk I still climbed the ninety-two iron steps,"
+   ],
+   [
+    64.68,
+    70.58,
+    "counting under my breath the way I had since I was a girl visiting my father."
+   ],
+   [
+    70.58,
+    77.3,
+    "He kept this light before me, through storms that rattled the cottage windows all night."
+   ],
+   [
+    77.3,
+    81.64,
+    "In the small room at the top, beside the great lens,"
+   ],
+   [
+    81.64,
+    85.56,
+    "sat the logbook he started in nineteen sixty-two,"
+   ],
+   [
+    85.56,
+    90.86,
+    "its cover swollen with salt air and its pages soft as cloth."
+   ],
+   [
+    90.86,
+    93.44,
+    "My father wrote down more than weather."
+   ],
+   [
+    93.44,
+    97.38,
+    "Wind northwest, sea rough, lamp lit at four forty."
+   ],
+   [
+    97.38,
+    101.2,
+    "Then, in smaller letters, Margaret brought soup."
+   ],
+   [
+    101.2,
+    103.32,
+    "When I took over, I kept his habit."
+   ],
+   [
+    103.32,
+    108.14,
+    "I wrote the wind and the visibility and the state of the lamp,"
+   ],
+   [
+    108.14,
+    114.94,
+    "and then I wrote the human things too, because a light is for anyone awake in the dark,"
+   ],
+   [
+    114.94,
+    117.9,
+    "wondering whether the shore is still there."
+   ],
+   [
+    117.9,
+    123.36,
+    "That final winter came in hard. Snow packed against the cottage door."
+   ],
+   [
+    123.36,
+    129.06,
+    "Ice formed on the gallery rail in clear, beautiful, treacherous ropes,"
+   ],
+   [
+    129.06,
+    132.42,
+    "and the steps rang under my boots."
+   ],
+   [
+    132.42,
+    137.54,
+    "Twice I crossed the rocks in my red raincoat and yellow sou'wester hat,"
+   ],
+   [
+    137.54,
+    141.18,
+    "just to check a cable or clear the vent."
+   ],
+   [
+    141.18,
+    145.98,
+    "People in town asked why I bothered, when the machines were coming."
+   ],
+   [
+    145.98,
+    151.18,
+    "I told them the light did not know that yet, and neither did the boats."
+   ],
+   [
+    151.18,
+    155.77,
+    "Down in the harbor, the fishing fleet still went out before daylight."
+   ],
+   [
+    155.77,
+    159.48,
+    "I knew most of them by the sound of their engines."
+   ],
+   [
+    159.48,
+    162.12,
+    "The Marigold belonged to Tomas Reed,"
+   ],
+   [
+    162.12,
+    167.86,
+    "who had fished these waters since he was fourteen and still called me Miss Ruth,"
+   ],
+   [
+    167.86,
+    171.82,
+    "though I had known him since he was in diapers."
+   ],
+   [
+    171.82,
+    175.34,
+    "His daughter Elena worked the deck beside him now,"
+   ],
+   [
+    175.34,
+    178.66,
+    "quick with a knot and quicker with an opinion."
+   ],
+   [
+    178.66,
+    184.2,
+    "In late February, the fog came down so thick that the harbor bell sounded muffled,"
+   ],
+   [
+    184.2,
+    186.92,
+    "as if it were ringing underwater."
+   ],
+   [
+    186.92,
+    192.08,
+    "I lit the lamp early, wrote it in the logbook, and listened to the radio,"
+   ],
+   [
+    192.08,
+    196.18,
+    "half to the voices and half to the silence between them."
+   ],
+   [
+    196.18,
+    202.68,
+    "That was when I heard Tomas, calm in the way men get when they are trying hard not to frighten"
+   ],
+   [
+    202.68,
+    204.48,
+    "anyone else in the room."
+   ],
+   [
+    204.48,
+    210.6,
+    "Ruth, he said, we have lost power off the point, and the fog has taken the shore."
+   ],
+   [
+    210.6,
+    213.76,
+    "Elena thinks we are drifting toward the ledge."
+   ],
+   [
+    213.76,
+    219.24,
+    "He gave me his last bearing, and I could hear Elena calling out numbers."
+   ],
+   [
+    219.24,
+    224.3,
+    "I told him to drop anchor if he could and keep the horn sounding."
+   ],
+   [
+    224.3,
+    228.78,
+    "Then I looked up at my lamp, turning steadily above the fog,"
+   ],
+   [
+    228.78,
+    232.64,
+    "and I did the one thing the manual never covered."
+   ],
+   [
+    232.64,
+    236.3,
+    "I switched the beam to manual and began to signal."
+   ],
+   [
+    236.3,
+    242.46,
+    "Three slow flashes. A pause. Three slow flashes again."
+   ],
+   [
+    242.46,
+    246.94,
+    "Just a rhythm Tomas would know from his grandfather and my father,"
+   ],
+   [
+    246.94,
+    250.24,
+    "who used it in the storm of seventy-eight."
+   ],
+   [
+    250.24,
+    255.98,
+    "If he saw even a smear of light, he would know which way the rock lay."
+   ],
+   [
+    255.98,
+    261.08,
+    "I flashed that pattern until my shoulder ached, writing nothing,"
+   ],
+   [
+    261.08,
+    267.22,
+    "saying his name out loud to an empty room, as if he might hear me through the glass."
+   ],
+   [
+    267.22,
+    272.96,
+    "Then the power failed. The lamp died, the radio hissed, and the cottage went dark."
+   ],
+   [
+    272.96,
+    277.2,
+    "For a moment I felt every one of my seventy-one years."
+   ],
+   [
+    277.2,
+    283.22,
+    "Then I took the big storm lantern from its hook, lit it with hands that only shook a little,"
+   ],
+   [
+    283.22,
+    285.9,
+    "and carried it out onto the gallery."
+   ],
+   [
+    285.9,
+    289.56,
+    "One lantern is a small thing against a Maine fog."
+   ],
+   [
+    289.56,
+    294.94,
+    "But a small thing, held steady in the right place, is not nothing at all."
+   ],
+   [
+    294.94,
+    299.88,
+    "What I did not know was that the town had heard Tomas on their own radios."
+   ],
+   [
+    299.88,
+    306.56,
+    "By the time I came down the stairs, lanterns were appearing along the pier, one after another,"
+   ],
+   [
+    306.56,
+    309.66,
+    "carried by people in boots and bathrobes."
+   ],
+   [
+    309.66,
+    314.32,
+    "Margaret from the bakery. Henry, now a grandfather himself."
+   ],
+   [
+    314.32,
+    318.68,
+    "Teenagers holding their lanterns high and very still."
+   ],
+   [
+    318.68,
+    322.84,
+    "The whole pier became a dotted line of warm light,"
+   ],
+   [
+    322.84,
+    327.46,
+    "pointing the way home across black water that none of us could see."
+   ],
+   [
+    327.46,
+    330.86,
+    "I stood at the end of the pier with my lantern raised,"
+   ],
+   [
+    330.86,
+    335.56,
+    "and every thirty seconds I covered and uncovered the flame."
+   ],
+   [
+    335.56,
+    339.58,
+    "Three slow flashes. A pause. Three again."
+   ],
+   [
+    339.58,
+    345.7,
+    "The foghorn from the Marigold answered, closer now, then closer still."
+   ],
+   [
+    345.7,
+    350.3,
+    "Elena's voice came over a borrowed radio, saying she could see us,"
+   ],
+   [
+    350.3,
+    355.32,
+    "and Tomas was steering by the lights as the engine coughed back to life."
+   ],
+   [
+    355.32,
+    360.0,
+    "When the Marigold slid into the harbor, nobody cheered right away."
+   ],
+   [
+    360.0,
+    367.06,
+    "We were Mainers, after all. We nodded, stamped our feet, and someone produced a thermos."
+   ],
+   [
+    367.06,
+    370.18,
+    "Tomas tied up with hands that trembled,"
+   ],
+   [
+    370.18,
+    375.44,
+    "then climbed onto the pier and hugged me hard enough to lift my sou'wester."
+   ],
+   [
+    375.44,
+    378.28,
+    "Elena wrote the time in my logbook herself,"
+   ],
+   [
+    378.28,
+    382.28,
+    "because I told her my hands were full of lantern."
+   ],
+   [
+    382.28,
+    387.02,
+    "Her handwriting was terrible, all slants and smudges."
+   ],
+   [
+    387.02,
+    389.62,
+    "I have never loved a page more."
+   ],
+   [
+    389.62,
+    395.2,
+    "The power came back before dawn, and the lamp resumed its turning as if nothing had"
+   ],
+   [
+    395.2,
+    401.86,
+    "happened. In the logbook I wrote the facts first, the way my father taught me."
+   ],
+   [
+    401.86,
+    406.48,
+    "Fog. Vessel in distress. Shore power lost."
+   ],
+   [
+    406.48,
+    413.2,
+    "Then underneath, in smaller letters, I wrote, The town held the light tonight."
+   ],
+   [
+    413.2,
+    418.1,
+    "I sat with that sentence while the sky went pale over the water."
+   ],
+   [
+    418.1,
+    423.48,
+    "Spring arrived the way it does here, reluctantly, then all at once."
+   ],
+   [
+    423.48,
+    429.68,
+    "The young technician came up the path with a laptop and a toolbox and an orange vest so bright"
+   ],
+   [
+    429.68,
+    432.86,
+    "it could probably be seen from Canada."
+   ],
+   [
+    432.86,
+    435.92,
+    "His name was Daniel, he was twenty-six,"
+   ],
+   [
+    435.92,
+    440.34,
+    "and to his credit he did not call the old lamp obsolete."
+   ],
+   [
+    440.34,
+    443.8,
+    "He asked how the lens behaved in a nor'easter."
+   ],
+   [
+    443.8,
+    450.36,
+    "He asked about the logbook. He read my father's first page standing up, slowly,"
+   ],
+   [
+    450.36,
+    452.74,
+    "the way you read something that matters."
+   ],
+   [
+    452.74,
+    459.28,
+    "On my last evening, Daniel walked the gallery with me and watched the beam sweep the harbor,"
+   ],
+   [
+    459.28,
+    465.82,
+    "over the Marigold and the pier. The sensors will do this now, he said."
+   ],
+   [
+    465.82,
+    467.82,
+    "Then he surprised me."
+   ],
+   [
+    467.82,
+    473.12,
+    "He asked whether I would keep writing the logbook, just the human parts,"
+   ],
+   [
+    473.12,
+    476.78,
+    "and leave it in the cottage for whoever came next."
+   ],
+   [
+    476.78,
+    479.62,
+    "The data goes to the office, he said."
+   ],
+   [
+    479.62,
+    482.36,
+    "But somebody should write down the rest."
+   ],
+   [
+    482.36,
+    487.22,
+    "So I still walk up the path some evenings, slower than I used to,"
+   ],
+   [
+    487.22,
+    490.44,
+    "and I sit where I can see the light turn."
+   ],
+   [
+    490.44,
+    497.26,
+    "The logbook lives on the cottage table now, its newest pages holding births, storms,"
+   ],
+   [
+    497.26,
+    500.78,
+    "and one bad drawing of a fishing boat."
+   ],
+   [
+    500.78,
+    507.6,
+    "The light blinks its pattern, steady and sure, and the shore is still where we left it."
+   ],
+   [
+    507.6,
+    511.38,
+    "People ask whether I miss being needed by the dark."
+   ],
+   [
+    511.38,
+    515.36,
+    "I tell them the truth, which is that I was never the light."
+   ],
+   [
+    515.36,
+    521.38,
+    "I was only its keeper, and keeping is something a whole town can learn to do."
+   ],
+   [
+    521.38,
+    526.72,
+    "When the power fails in your own life, and the fog takes the familiar shore,"
+   ],
+   [
+    526.72,
+    531.6,
+    "who are the people that would come down to the pier with lanterns for you,"
+   ],
+   [
+    531.6,
+    534.83,
+    "and have you told them lately that you would do the same?"
+   ]
+  ],
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 16.14,
+    "object": "lighthouse",
+    "para": 0
+   },
+   {
+    "start": 16.14,
+    "end": 51.28,
+    "object": "lighthouse",
+    "para": 1
+   },
+   {
+    "start": 51.28,
+    "end": 90.86,
+    "object": "lighthouse",
+    "para": 2
+   },
+   {
+    "start": 90.86,
+    "end": 117.9,
+    "object": "stairs",
+    "para": 3
+   },
+   {
+    "start": 117.9,
+    "end": 151.18,
+    "object": "lighthouse",
+    "para": 4
+   },
+   {
+    "start": 151.18,
+    "end": 178.66,
+    "object": "stairs",
+    "para": 5
+   },
+   {
+    "start": 178.66,
+    "end": 204.48,
+    "object": "boat",
+    "para": 6
+   },
+   {
+    "start": 204.48,
+    "end": 236.3,
+    "object": "lighthouse",
+    "para": 7
+   },
+   {
+    "start": 236.3,
+    "end": 267.22,
+    "object": "fog",
+    "para": 8
+   },
+   {
+    "start": 267.22,
+    "end": 294.94,
+    "object": "lighthouse",
+    "para": 9
+   },
+   {
+    "start": 294.94,
+    "end": 327.46,
+    "object": "lantern",
+    "para": 10
+   },
+   {
+    "start": 327.46,
+    "end": 355.32,
+    "object": "lantern",
+    "para": 11
+   },
+   {
+    "start": 355.32,
+    "end": 389.62,
+    "object": "lighthouse",
+    "para": 12
+   },
+   {
+    "start": 389.62,
+    "end": 418.1,
+    "object": "lantern",
+    "para": 13
+   },
+   {
+    "start": 418.1,
+    "end": 452.74,
+    "object": "lighthouse",
+    "para": 14
+   },
+   {
+    "start": 452.74,
+    "end": 482.36,
+    "object": "lighthouse",
+    "para": 15
+   },
+   {
+    "start": 482.36,
+    "end": 507.6,
+    "object": "letter",
+    "para": 16
+   },
+   {
+    "start": 507.6,
+    "end": 534.83,
+    "object": "pier",
+    "para": 17
+   }
+  ]
+ },
+ "story10": {
+  "id": "story10",
+  "num": 10,
+  "slug": "trophy-case",
+  "title": "The Janitor Who Kept the Trophy Case Shining",
+  "audio": "fb-storytelling/story-10-trophy-case.mp3",
+  "backdrop": "school",
+  "hero": "#F2B705",
+  "accent": "#6C3483",
+  "bg": "#2A1A4A",
+  "bg2": "#6C3483",
+  "ground": "#4A2E5C",
+  "ink": "#FFF7E0",
+  "main": {
+   "name": "Tomas",
+   "skin": "#A9714B",
+   "hair": "#D9D9D9",
+   "hairStyle": "short",
+   "clothes": "#6C3483",
+   "pants": "#2E2A4A",
+   "accessory": "keys",
+   "beard": false,
+   "mustache": true
+  },
+  "second": {
+   "name": "Ana",
+   "skin": "#C68863",
+   "hair": "#241612",
+   "hairStyle": "ponytail",
+   "clothes": "#F2B705",
+   "pants": "#4A2E5C",
+   "accessory": "none",
+   "beard": false
+  },
+  "duration": 493.72,
+  "captions": [
+   [
+    0.0,
+    5.18,
+    "Nobody ever clapped when Tomas Reyes unlocked the gym before sunrise, but he could tell"
+   ],
+   [
+    5.18,
+    8.72,
+    "you the name on every trophy in the case by the front doors."
+   ],
+   [
+    8.72,
+    14.76,
+    "For thirty years in Tucson, Arizona, he arrived while the desert sky was still purple."
+   ],
+   [
+    14.76,
+    20.62,
+    "My name is Tomas Reyes. I am sixty-three years old, and on any ordinary morning you"
+   ],
+   [
+    20.62,
+    23.26,
+    "probably would have passed me without slowing down."
+   ],
+   [
+    23.26,
+    28.9,
+    "I wore a purple work shirt, a cap against the sun, and a ring of keys that announced me"
+   ],
+   [
+    28.9,
+    31.66,
+    "before I turned a corner. Students called me Mr."
+   ],
+   [
+    31.66,
+    35.68,
+    "Reyes when they remembered, and hey, sir, when they did not."
+   ],
+   [
+    35.68,
+    40.56,
+    "The trophy case stood between the main office and the gym, where every visitor walked"
+   ],
+   [
+    40.56,
+    47.04,
+    "past it. It was not grand. The wood had darkened, one hinge complained, and the glass"
+   ],
+   [
+    47.04,
+    50.7,
+    "collected fingerprints faster than I could wipe them away."
+   ],
+   [
+    50.7,
+    56.06,
+    "Still, I polished it every Friday and gave it a quick shine on Monday mornings, always"
+   ],
+   [
+    56.06,
+    60.56,
+    "with a soft cloth, never paper towels, because paper can scratch."
+   ],
+   [
+    60.56,
+    65.06,
+    "People asked why I bothered with trophies from students who had graduated decades"
+   ],
+   [
+    65.06,
+    69.08,
+    "earlier. I told them a trophy is not really about metal."
+   ],
+   [
+    69.08,
+    75.08,
+    "It is proof that an ordinary Tuesday once became a day somebody would remember for life."
+   ],
+   [
+    75.08,
+    80.48,
+    "A shy kid sees a name behind that glass and thinks, maybe there is room for mine."
+   ],
+   [
+    80.48,
+    84.08,
+    "Clean glass can remind a school who it has been."
+   ],
+   [
+    84.08,
+    89.74,
+    "I knew the gym banners the same way. Purple and gold, row after row, swaying whenever"
+   ],
+   [
+    89.74,
+    93.16,
+    "the doors opened and desert air pushed inside."
+   ],
+   [
+    93.16,
+    97.92,
+    "I swept under them after games, when the bleachers were empty and the scoreboard had"
+   ],
+   [
+    97.92,
+    103.78,
+    "gone dark. In that quiet, you can almost hear every cheer that ever bounced off the"
+   ],
+   [
+    103.78,
+    108.98,
+    "walls. The winter Ana Delgado was fifteen, she carried her science fair project through"
+   ],
+   [
+    108.98,
+    111.78,
+    "that hallway like it was made of eggshells."
+   ],
+   [
+    111.78,
+    117.84,
+    "Ana was quiet, with a dark ponytail and a gold sweater she wore almost every day."
+   ],
+   [
+    117.84,
+    123.06,
+    "Her volcano showed how pressure builds beneath the earth, with painted slopes, a clear"
+   ],
+   [
+    123.06,
+    126.48,
+    "tube, and a small pump she had wired herself."
+   ],
+   [
+    126.48,
+    131.3,
+    "The afternoon before judging, I found her on the floor beside the trophy case, holding"
+   ],
+   [
+    131.3,
+    136.9,
+    "one side of the volcano in both hands. A cart had bumped her near the science wing."
+   ],
+   [
+    136.9,
+    142.18,
+    "The cone had cracked, the tube had snapped, and red paint had smeared her poster."
+   ],
+   [
+    142.18,
+    147.78,
+    "She was not crying loudly. She was very still, the way young people get when deciding"
+   ],
+   [
+    147.78,
+    150.1,
+    "whether hope is worth the embarrassment."
+   ],
+   [
+    150.1,
+    153.92,
+    "She told me her mother worked nights and could not come to the fair."
+   ],
+   [
+    153.92,
+    159.54,
+    "Her teacher had said the project showed real promise, a word Ana repeated as if she did"
+   ],
+   [
+    159.54,
+    164.42,
+    "not trust it. Then she said she would tell the judges she had withdrawn."
+   ],
+   [
+    164.42,
+    170.17,
+    "I asked if I could take a look. She shrugged, but she moved the broken pieces toward me."
+   ],
+   [
+    170.17,
+    175.78,
+    "She had not given up yet. That night, after the last club went home, I set the volcano"
+   ],
+   [
+    175.78,
+    182.48,
+    "on my workbench in the supply room. I found thin wood, epoxy, two clamps, and paint"
+   ],
+   [
+    182.48,
+    188.08,
+    "close to her red. I repaired the tube first, because without it the whole idea fell"
+   ],
+   [
+    188.08,
+    194.4,
+    "apart. Then I rebuilt the cracked slope from the inside, so her own work still showed."
+   ],
+   [
+    194.4,
+    199.64,
+    "I only made it whole again. I worked past the hour when I usually locked the gym."
+   ],
+   [
+    199.64,
+    203.68,
+    "My keys swung against the bench each time I reached for a tool."
+   ],
+   [
+    203.68,
+    207.6,
+    "I tested the pump three times. First, nothing happened."
+   ],
+   [
+    207.6,
+    213.7,
+    "Second, a bubble rose and stopped. Third, red foam climbed the tube and spilled gently"
+   ],
+   [
+    213.7,
+    218.66,
+    "over the rim, and I laughed out loud in that empty room like a man who had won"
+   ],
+   [
+    218.66,
+    223.54,
+    "something. In the morning I left the volcano outside the science classroom with a note"
+   ],
+   [
+    223.54,
+    227.14,
+    "that said only, It still works. Good luck today."
+   ],
+   [
+    227.14,
+    232.68,
+    "I did not sign it. At lunch Ana found me near the trophy case with my mop."
+   ],
+   [
+    232.68,
+    236.78,
+    "She said, Mr. Reyes, my volcano erupted right on time."
+   ],
+   [
+    236.78,
+    239.9,
+    "I said, Then it sounds like you built a good one."
+   ],
+   [
+    239.9,
+    245.0,
+    "She smiled and did not hurry away. Ana did not win first place."
+   ],
+   [
+    245.0,
+    249.16,
+    "She earned an honorable mention and a ribbon she carried home folded inside her"
+   ],
+   [
+    249.16,
+    252.5,
+    "notebook. Some might call that a small ending."
+   ],
+   [
+    252.5,
+    257.82,
+    "I never did. What mattered was that she stood beside her work, explained it in her own"
+   ],
+   [
+    257.82,
+    261.2,
+    "voice, and stayed in the room when staying was hard."
+   ],
+   [
+    261.2,
+    266.42,
+    "Years passed in bells and seasons and faces that change faster than you expect."
+   ],
+   [
+    266.42,
+    269.98,
+    "My mustache went gray. The key ring grew heavier."
+   ],
+   [
+    269.98,
+    275.08,
+    "Through it all I kept the trophy case shining, and sometimes I wondered what became of"
+   ],
+   [
+    275.08,
+    279.12,
+    "the girl in the gold sweater whose volcano erupted right on time."
+   ],
+   [
+    279.12,
+    283.5,
+    "Then one August morning, a young woman stopped in the hallway while I polished the"
+   ],
+   [
+    283.5,
+    288.98,
+    "glass. Dark ponytail, teacher's badge, a box of supplies against her hip."
+   ],
+   [
+    288.98,
+    291.96,
+    "She said, You still use the soft cloth."
+   ],
+   [
+    291.96,
+    296.88,
+    "There was Ana, grown, back to teach science in the very wing where her project had"
+   ],
+   [
+    296.88,
+    302.16,
+    "broken. She had come home because somebody here once made her feel her work deserved a"
+   ],
+   [
+    302.16,
+    307.26,
+    "second chance. Ana became the teacher students sought when experiments failed."
+   ],
+   [
+    307.26,
+    312.12,
+    "She kept spare glue, tape, batteries, and patience in her desk."
+   ],
+   [
+    312.12,
+    317.48,
+    "On her classroom wall she pinned that faded ribbon, because it reminded students that a"
+   ],
+   [
+    317.48,
+    320.48,
+    "repaired thing can still be a worthy thing."
+   ],
+   [
+    320.48,
+    325.68,
+    "Watching her teach, I understood that night with the volcano had never really ended."
+   ],
+   [
+    325.68,
+    330.74,
+    "It had simply changed hands. Not long after Ana returned, the district announced a"
+   ],
+   [
+    330.74,
+    336.6,
+    "hallway renovation. New lights, wider doors, fresh paint, and a plan to remove the old"
+   ],
+   [
+    336.6,
+    339.58,
+    "trophy case for a display screen. I understood."
+   ],
+   [
+    339.58,
+    344.36,
+    "The case was old, and a screen could show a thousand photographs."
+   ],
+   [
+    344.36,
+    349.92,
+    "Still, seeing measurements taped along the wall, something in my chest went quiet."
+   ],
+   [
+    349.92,
+    353.5,
+    "Thirty years of Fridays were about to be carried out."
+   ],
+   [
+    353.5,
+    357.24,
+    "I did not make a speech. Men like me rarely do."
+   ],
+   [
+    357.24,
+    363.2,
+    "I kept polishing the glass each week, a little more slowly, reading the names as I went."
+   ],
+   [
+    363.2,
+    367.48,
+    "Ana noticed. She asked what would happen to the trophies, and I said they would be"
+   ],
+   [
+    367.48,
+    372.84,
+    "stored somewhere safe. She nodded like she was already thinking three steps ahead, the"
+   ],
+   [
+    372.84,
+    377.78,
+    "same look she wore at fifteen. What Ana did next, she did with students and alumni,"
+   ],
+   [
+    377.78,
+    381.9,
+    "without telling me. They wrote notes, hundreds of them."
+   ],
+   [
+    381.9,
+    386.04,
+    "Notes from former players, singers, spellers, and scientists."
+   ],
+   [
+    386.04,
+    389.62,
+    "Notes from parents who remembered a name behind that glass."
+   ],
+   [
+    389.62,
+    394.88,
+    "Notes from students who never won anything, thanking the man who unlocked doors, found"
+   ],
+   [
+    394.88,
+    400.14,
+    "lost jackets, and kept the hallway ready for their ordinary, important days."
+   ],
+   [
+    400.14,
+    404.66,
+    "On the last Friday before construction, Ana asked me to come to the hallway after"
+   ],
+   [
+    404.66,
+    410.76,
+    "school. I expected to move boxes. Instead, students lined both walls, teachers stood"
+   ],
+   [
+    410.76,
+    415.14,
+    "quietly, and a new trophy case waited beneath a purple cloth."
+   ],
+   [
+    415.14,
+    420.46,
+    "When they pulled it away, the old trophies rested inside, surrounded by folded notes"
+   ],
+   [
+    420.46,
+    424.8,
+    "like small white birds, and a little gold plaque shaped like a mop."
+   ],
+   [
+    424.8,
+    429.92,
+    "The plaque said, For Tomas Reyes, who kept our stories shining."
+   ],
+   [
+    429.92,
+    435.52,
+    "I stood there with my keys in my hand, and for once I did not know which door to open."
+   ],
+   [
+    435.52,
+    441.1,
+    "Ana told everyone about a broken volcano and a note that said, It still works."
+   ],
+   [
+    441.1,
+    445.72,
+    "Then the students clapped, and the sound rolled down the hallway and into the gym."
+   ],
+   [
+    445.72,
+    451.5,
+    "I still arrive before sunrise, while the sky over the desert turns from purple to gold."
+   ],
+   [
+    451.5,
+    455.12,
+    "The cactus by the front walk stands where it always stood."
+   ],
+   [
+    455.12,
+    460.16,
+    "The new case shines, and some mornings I find a fresh note beside a trophy."
+   ],
+   [
+    460.16,
+    466.24,
+    "I polish the glass with my soft cloth, slower now, and read every name, including the"
+   ],
+   [
+    466.24,
+    471.06,
+    "one on the little mop-shaped plaque. So here is what I have come to believe."
+   ],
+   [
+    471.06,
+    475.46,
+    "A life does not have to be announced over a loudspeaker to matter."
+   ],
+   [
+    475.46,
+    480.66,
+    "Sometimes it is measured in doors unlocked, floors swept, broken things quietly"
+   ],
+   [
+    480.66,
+    486.6,
+    "repaired, and glass kept clear so others can see themselves more brightly."
+   ],
+   [
+    486.6,
+    491.78,
+    "Who in your life has been quietly keeping the glass clean, and what might change if they"
+   ],
+   [
+    491.78,
+    493.72,
+    "finally heard somebody noticed?"
+   ]
+  ],
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 14.76,
+    "object": "trophy",
+    "para": 0
+   },
+   {
+    "start": 14.76,
+    "end": 35.68,
+    "object": "keys",
+    "para": 1
+   },
+   {
+    "start": 35.68,
+    "end": 60.56,
+    "object": "trophy",
+    "para": 2
+   },
+   {
+    "start": 60.56,
+    "end": 84.08,
+    "object": "school",
+    "para": 3
+   },
+   {
+    "start": 84.08,
+    "end": 104.38,
+    "object": "trophy",
+    "para": 4
+   },
+   {
+    "start": 104.38,
+    "end": 126.48,
+    "object": "project",
+    "para": 5
+   },
+   {
+    "start": 126.48,
+    "end": 150.1,
+    "object": "trophy",
+    "para": 6
+   },
+   {
+    "start": 150.1,
+    "end": 172.12,
+    "object": "project",
+    "para": 7
+   },
+   {
+    "start": 172.12,
+    "end": 196.46,
+    "object": "project",
+    "para": 8
+   },
+   {
+    "start": 196.46,
+    "end": 219.32,
+    "object": "keys",
+    "para": 9
+   },
+   {
+    "start": 219.32,
+    "end": 242.92,
+    "object": "trophy",
+    "para": 10
+   },
+   {
+    "start": 242.92,
+    "end": 261.2,
+    "object": "note",
+    "para": 11
+   },
+   {
+    "start": 261.2,
+    "end": 279.12,
+    "object": "trophy",
+    "para": 12
+   },
+   {
+    "start": 279.12,
+    "end": 303.4,
+    "object": "project",
+    "para": 13
+   },
+   {
+    "start": 303.4,
+    "end": 327.66,
+    "object": "school",
+    "para": 14
+   },
+   {
+    "start": 327.66,
+    "end": 353.5,
+    "object": "trophy",
+    "para": 15
+   },
+   {
+    "start": 353.5,
+    "end": 374.8,
+    "object": "trophy",
+    "para": 16
+   },
+   {
+    "start": 374.8,
+    "end": 400.14,
+    "object": "note",
+    "para": 17
+   },
+   {
+    "start": 400.14,
+    "end": 424.8,
+    "object": "trophy",
+    "para": 18
+   },
+   {
+    "start": 424.8,
+    "end": 445.72,
+    "object": "keys",
+    "para": 19
+   },
+   {
+    "start": 445.72,
+    "end": 468.54,
+    "object": "trophy",
+    "para": 20
+   },
+   {
+    "start": 468.54,
+    "end": 493.72,
+    "object": "project",
+    "para": 21
+   }
+  ]
+ }
+}
